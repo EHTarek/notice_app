@@ -1,0 +1,78 @@
+{
+  "app": {
+    "title": "Notice 101"
+  },
+  "notices": {
+    "title": "Notices",
+    "mark_all_read": "Mark all read",
+    "new_label": "New",
+    "unread_count_semantics": "{count} unread notices",
+    "status_unread": "Unread",
+    "status_read": "Read",
+    "tap_to_open": "Opens the notice",
+    "tap_to_close": "Closes the notice",
+    "attachment": "Attachment",
+    "has_attachment": "Has an attachment",
+    "swipe_mark_read": "Mark as read",
+    "swipe_mark_unread": "Mark as unread",
+    "loading_semantics": "Loading notices"
+  },
+  "filters": {
+    "all": "All",
+    "unread": "Unread",
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+  "category": {
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+  "states": {
+    "empty_title": "No notices yet",
+    "empty_body": "New notices from your school show up here",
+    "caught_up_title": "You're all caught up",
+    "caught_up_body": "No unread notices right now. New ones will show up here.",
+    "category_empty_title": "Nothing here yet",
+    "category_empty_body": "There are no notices in this category right now.",
+    "error_title": "Couldn't load notices",
+    "error_body": "Check your connection and try again.",
+    "retry": "Retry"
+  },
+  "feedback": {
+    "mark_read_failed": "Couldn't mark as read",
+    "mark_unread_failed": "Couldn't mark as unread",
+    "mark_all_failed": "Couldn't mark all as read",
+    "refresh_failed": "Couldn't refresh. Showing the notices you already have.",
+    "marked_read": "Marked as read",
+    "marked_unread": "Marked as unread",
+    "link_failed": "Couldn't open the attachment",
+    "retry": "Retry",
+    "undo": "Undo"
+  },
+  "time": {
+    "just_now": "Just now",
+    "minutes_ago": "{n} min ago",
+    "hours_ago": "{n} h ago",
+    "yesterday": "Yesterday"
+  },
+  "settings": {
+    "menu": "Settings",
+    "switch_language": "বাংলায় দেখুন",
+    "theme_system": "System theme",
+    "theme_light": "Light theme",
+    "theme_dark": "Dark theme",
+    "debug_tools": "Debug tools"
+  },
+  "debug": {
+    "title": "Debug tools",
+    "subtitle": "Each switch affects only the next request, then turns itself off.",
+    "fail_next_load": "Fail the next load",
+    "fail_next_load_hint": "Shows the error state, or a refresh snackbar if notices are on screen.",
+    "fail_next_save": "Fail the next save",
+    "fail_next_save_hint": "Open a notice to see the rollback and Retry snackbar.",
+    "empty_next_load": "Return no notices on the next load",
+    "empty_next_load_hint": "Pull to refresh to see the empty state."
+  }
+}

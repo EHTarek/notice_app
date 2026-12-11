@@ -1,0 +1,78 @@
+{
+  "app": {
+    "title": "নোটিশ ১০১"
+  },
+  "notices": {
+    "title": "নোটিশ",
+    "mark_all_read": "সব পড়া হয়েছে",
+    "new_label": "নতুন",
+    "unread_count_semantics": "{count}টি না-পড়া নোটিশ",
+    "status_unread": "পড়া হয়নি",
+    "status_read": "পড়া হয়েছে",
+    "tap_to_open": "নোটিশটি খোলে",
+    "tap_to_close": "নোটিশটি বন্ধ করে",
+    "attachment": "সংযুক্তি",
+    "has_attachment": "সংযুক্তি আছে",
+    "swipe_mark_read": "পড়া হয়েছে চিহ্নিত করুন",
+    "swipe_mark_unread": "না-পড়া চিহ্নিত করুন",
+    "loading_semantics": "নোটিশ লোড হচ্ছে"
+  },
+  "filters": {
+    "all": "সব",
+    "unread": "না-পড়া",
+    "exams": "পরীক্ষা",
+    "classes": "ক্লাস",
+    "general": "সাধারণ"
+  },
+  "category": {
+    "exams": "পরীক্ষা",
+    "classes": "ক্লাস",
+    "general": "সাধারণ"
+  },
+  "states": {
+    "empty_title": "এখনো কোনো নোটিশ নেই",
+    "empty_body": "তোমার স্কুলের নতুন নোটিশ এখানে দেখা যাবে",
+    "caught_up_title": "সব নোটিশ পড়া শেষ",
+    "caught_up_body": "এই মুহূর্তে কোনো না-পড়া নোটিশ নেই। নতুন নোটিশ এলে এখানে দেখা যাবে।",
+    "category_empty_title": "এখানে এখনো কিছু নেই",
+    "category_empty_body": "এই বিভাগে এখন কোনো নোটিশ নেই।",
+    "error_title": "নোটিশ লোড করা যায়নি",
+    "error_body": "ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।",
+    "retry": "আবার চেষ্টা করুন"
+  },
+  "feedback": {
+    "mark_read_failed": "পড়া হয়েছে চিহ্নিত করা যায়নি",
+    "mark_unread_failed": "না-পড়া চিহ্নিত করা যায়নি",
+    "mark_all_failed": "সব নোটিশ পড়া হয়েছে চিহ্নিত করা যায়নি",
+    "refresh_failed": "রিফ্রেশ করা যায়নি। আগের নোটিশগুলো দেখানো হচ্ছে।",
+    "marked_read": "পড়া হয়েছে চিহ্নিত করা হলো",
+    "marked_unread": "না-পড়া চিহ্নিত করা হলো",
+    "link_failed": "সংযুক্তি খোলা যায়নি",
+    "retry": "আবার চেষ্টা",
+    "undo": "ফিরিয়ে নিন"
+  },
+  "time": {
+    "just_now": "এইমাত্র",
+    "minutes_ago": "{n} মিনিট আগে",
+    "hours_ago": "{n} ঘণ্টা আগে",
+    "yesterday": "গতকাল"
+  },
+  "settings": {
+    "menu": "সেটিংস",
+    "switch_language": "View in English",
+    "theme_system": "সিস্টেম থিম",
+    "theme_light": "লাইট থিম",
+    "theme_dark": "ডার্ক থিম",
+    "debug_tools": "ডিবাগ টুলস"
+  },
+  "debug": {
+    "title": "ডিবাগ টুলস",
+    "subtitle": "প্রতিটি সুইচ শুধু পরের অনুরোধে কাজ করে, তারপর নিজে থেকেই বন্ধ হয়ে যায়।",
+    "fail_next_load": "পরের লোড ব্যর্থ করুন",
+    "fail_next_load_hint": "এরর স্টেট দেখায়, অথবা নোটিশ থাকলে রিফ্রেশ স্ন্যাকবার দেখায়।",
+    "fail_next_save": "পরের সেভ ব্যর্থ করুন",
+    "fail_next_save_hint": "রোলব্যাক ও আবার চেষ্টার স্ন্যাকবার দেখতে একটি নোটিশ খুলুন।",
+    "empty_next_load": "পরের লোডে কোনো নোটিশ ফেরত দেবেন না",
+    "empty_next_load_hint": "খালি স্টেট দেখতে টেনে রিফ্রেশ করুন।"
+  }
+}
