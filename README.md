@@ -8,9 +8,9 @@ English and Bangla · light and dark mode · mock API only (no keys, no network 
 |---|---|---|---|
 | ![](docs/screenshots/02_notices.png) | ![](docs/screenshots/03_notice_opened.png) | ![](docs/screenshots/04_save_failed.png) | ![](docs/screenshots/06_all_caught_up.png) |
 
-| Loading | Bangla · dark |
+| Loading | Empty | Error | Bangla · dark |
 |---|---|---|---|
-| ![](docs/screenshots/01_loading.png) | ![](docs/screenshots/09_dark_bangla.png) |
+| ![](docs/screenshots/01_loading.png) | ![](docs/screenshots/11_empty.png) | ![](docs/screenshots/10_error.png) | ![](docs/screenshots/09_dark_bangla.png) |
 
 There are more screenshots (Unread filter, swipe with Undo, Bangla light) in [`docs/screenshots/`](docs/screenshots/).
 
