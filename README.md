@@ -39,12 +39,6 @@ dart format --set-exit-if-changed lib test integration_test
 flutter test                     # 24 unit + widget tests
 ```
 
-Re-record the demo and screenshots (iOS simulator + ffmpeg):
-
-```bash
-tool/record_demo.sh <simulator-udid>   # writes docs/demo.mp4 and docs/screenshots/
-```
-
 ### Seeing each state (as the brief asks)
 
 | State | How |
